@@ -36,7 +36,7 @@ export default function Features() {
               }}
             >
               {/* Dark overlay for text readability */}
-              <div className="absolute inset-0 bg-black opacity-60" />
+              <div className="absolute inset-0" style={{ backgroundColor: 'rgba(44, 40, 40, 0.6)' }} />
 
               {/* Content */}
               <div className="relative z-10 p-10 h-full flex flex-col justify-end">

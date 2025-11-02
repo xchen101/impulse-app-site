@@ -9,7 +9,7 @@ export default function Hero() {
       }}
     >
       {/* Dark overlay */}
-      <div className="absolute inset-0 bg-black opacity-40" />
+      <div className="absolute inset-0" style={{ backgroundColor: 'rgba(44, 40, 40, 0.4)' }} />
 
       {/* Content */}
       <div className="relative z-10 text-center px-6 max-w-4xl">
